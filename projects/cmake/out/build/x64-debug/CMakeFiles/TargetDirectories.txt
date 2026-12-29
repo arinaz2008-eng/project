@@ -1,0 +1,3 @@
+D:/projects/cmake/out/build/x64-debug/CMakeFiles/byte_reader.dir
+D:/projects/cmake/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/projects/cmake/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
